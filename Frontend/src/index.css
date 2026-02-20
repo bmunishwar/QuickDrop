@@ -1,0 +1,29 @@
+:root {
+  font-family: "Space Grotesk", "Sora", "Segoe UI", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #14303b;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 8% 12%, rgba(14, 165, 164, 0.24), transparent 34%),
+    radial-gradient(circle at 86% 14%, rgba(251, 146, 60, 0.2), transparent 30%),
+    linear-gradient(180deg, #e9f5f7 0%, #f7fbfc 55%, #f2f8f8 100%);
+}
+
+a {
+  color: inherit;
+}
