@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Eggs">
+  <rect width="640" height="400" fill="#f3efe6"/>
+  <rect x="140" y="190" width="360" height="130" rx="20" fill="#8f5f3b"/>
+  <ellipse cx="220" cy="180" rx="42" ry="56" fill="#fff9ea"/>
+  <ellipse cx="320" cy="170" rx="42" ry="56" fill="#fff8e4"/>
+  <ellipse cx="420" cy="180" rx="42" ry="56" fill="#fff7df"/>
+  <text x="320" y="350" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" fill="#6d3f1f" font-weight="700">EGGS</text>
+</svg>

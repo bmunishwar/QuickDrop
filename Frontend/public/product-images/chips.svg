@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Potato Chips">
+  <rect width="640" height="400" fill="#fff0da"/>
+  <path d="M240 80h160l-20 260h-120z" fill="#f5bf3d" stroke="#b47b16" stroke-width="8"/>
+  <circle cx="320" cy="190" r="42" fill="#ffe08e"/>
+  <text x="320" y="203" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#8a5a00" font-weight="700">CRISPY</text>
+  <text x="320" y="340" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#8a5a00" font-weight="700">CHIPS</text>
+</svg>

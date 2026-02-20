@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Bread">
+  <rect width="640" height="400" fill="#fff2dd"/>
+  <rect x="120" y="150" width="400" height="170" rx="80" fill="#d48b3a" stroke="#9f5c20" stroke-width="8"/>
+  <rect x="150" y="180" width="340" height="120" rx="56" fill="#efb56d"/>
+  <text x="320" y="240" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="42" fill="#7b3f10" font-weight="700">BREAD</text>
+</svg>

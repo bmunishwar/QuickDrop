@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Orange Juice">
+  <rect width="640" height="400" fill="#fff1df"/>
+  <rect x="230" y="90" width="180" height="230" rx="20" fill="#ff9f2e" stroke="#c96f00" stroke-width="8"/>
+  <rect x="290" y="60" width="60" height="40" rx="10" fill="#ffe4b7"/>
+  <circle cx="320" cy="210" r="48" fill="#ffdba8"/>
+  <text x="320" y="225" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#a95900" font-weight="700">OJ</text>
+  <text x="320" y="352" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#a95900" font-weight="700">JUICE</text>
+</svg>

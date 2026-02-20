@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="QuickDrop product placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#dff4f5"/>
+      <stop offset="100%" stop-color="#b8e2e6"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#bg)"/>
+  <g fill="#0f4f61" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <text x="300" y="168" font-size="38" font-weight="700">QuickDrop</text>
+    <text x="300" y="206" font-size="20" opacity="0.8">Product Image Unavailable</text>
+  </g>
+</svg>

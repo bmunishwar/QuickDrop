@@ -2,5 +2,6 @@
   "mongoURI": "mongodb://127.0.0.1:27017/quickcommerce",
   "jwtSecret": "mySuperSecretKey",
   "port": 5000,
-  "geminiApiKey": "PUT_YOUR_GEMINI_API_KEY_HERE"
+  "orderProcessingBaseUrl": "http://localhost:5001",
+  "geminiApiKey": "AIzaSyCovkztLW-oMcH4Mi_3yJyCFJcNaUHhOdA"
 }

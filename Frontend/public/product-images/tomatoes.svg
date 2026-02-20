@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Tomatoes">
+  <rect width="640" height="400" fill="#ffe7e7"/>
+  <circle cx="220" cy="210" r="78" fill="#e53b3b"/>
+  <circle cx="320" cy="190" r="88" fill="#ef4949"/>
+  <circle cx="420" cy="220" r="76" fill="#db3131"/>
+  <polygon points="320,95 338,125 302,125" fill="#2c9b4b"/>
+  <text x="320" y="350" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="36" fill="#8d1f1f" font-weight="700">TOMATOES</text>
+</svg>

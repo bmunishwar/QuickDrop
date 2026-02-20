@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Milk">
+  <rect width="640" height="400" fill="#e7f3ff"/>
+  <rect x="220" y="80" width="200" height="250" rx="28" fill="#ffffff" stroke="#8ab9e6" stroke-width="8"/>
+  <rect x="250" y="40" width="140" height="60" rx="16" fill="#cfe8ff"/>
+  <text x="320" y="230" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" fill="#1e5a8a" font-weight="700">MILK</text>
+</svg>
